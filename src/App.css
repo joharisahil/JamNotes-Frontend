@@ -1,0 +1,28 @@
+/* Minimal global overrides */
+.task-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.task-table-wrapper::-webkit-scrollbar {
+    height: 6px;
+}
+
+.task-table-wrapper::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.task-table-wrapper::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 3px;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
